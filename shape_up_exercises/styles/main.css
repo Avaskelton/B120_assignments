@@ -1,0 +1,56 @@
+body{
+    font-family:sans-serif;
+}
+
+h1{
+    font-size:250%;
+}
+
+h2{
+    font-size:150%;
+}
+
+h3{
+    font-size:125%;
+}
+
+section a:link,
+section a:visited {
+    color: maroon;
+}
+
+section a:hover,
+section a:focus {
+    color: steelblue;
+}
+
+header img {
+    float: left;
+}
+
+header h1,
+header h2{
+    margin-left: 100px;
+}
+
+header h1{
+    color: steelblue;
+    font-style: italic;
+    text-shadow: 2px 2px 2px steelblue;
+}
+
+li{
+    margin-bottom: 5px;
+}
+
+footer{
+    font-size: 75%;
+    text-align: center;
+}
+
+
+
+
+
+
+
