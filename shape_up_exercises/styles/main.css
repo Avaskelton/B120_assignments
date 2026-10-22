@@ -1,5 +1,17 @@
+*{
+    margin: 0; /*Removes default margin*/
+    padding:0; /*Removes default padding*/
+}
+
+
 body{
     font-family:sans-serif;
+    width:700px; /*Makes webpage 700px wide*/
+    margin: 0 auto; /*Centers webpage in browser*/
+    border: 3px solid steelblue; /*Adds steelblue border*/
+    box-shadow: 0 0 10px black; /*Black shadow around page*/
+    
+    
 }
 
 h1{
@@ -24,6 +36,18 @@ section a:focus {
     color: steelblue;
 }
 
+header{
+    border-bottom: 3px solid steelblue; /*Adds steelblue line under header*/
+    background: linear-gradient(to bottom, white, lightsteelblue); /*Makes background white to lightsteelblue*/
+}
+
+aside{
+    border: 3px solid steelblue; /*Round steelblue border*/
+    border-radius: 10px; /*Rounds corners of border*/
+}
+
+
+
 header img {
     float: left;
 }
@@ -46,6 +70,8 @@ li{
 footer{
     font-size: 75%;
     text-align: center;
+    background-color: steelblue; /*Makes background steelblue*/
+    color:white; /*Changes text to white*/
 }
 
 
