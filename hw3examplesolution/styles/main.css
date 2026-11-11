@@ -49,9 +49,9 @@ header {
 
 /* the styles for the main element  */
 main {
-    clear: left;
-    display: flex;
-    padding: 0 1.5em 1em;
+    clear: left; /*Keeps main below and content above*/
+    display: block; /*Stacks section and aside vertical*/
+    padding: 0 1.5em 1em; /*Spacing*/
 }
 
 #nav_menu{
@@ -60,8 +60,15 @@ main {
 
 #nav_menu > ul {
     list-style-type: none; /*Removes bullet points*/
-    display: flex; /*Places items next to each other*/
-    flex-wrap:wrap; /*Moves items down if there's not enough space*/
+    display: block; /*Stacks vertically*/
+    padding: 0; /*Removes extra spacing*/
+    margin:0; /*Removes default margins*/
+}
+
+#nav_menu > ul > li > a{
+    display: block; /*Each link has its own line*/
+    width: 100%; /*Makes links fill width*/
+    padding: .75em; /*Adds space around links*/
 }
 
 #nav_menu ul li{
@@ -114,7 +121,7 @@ main {
 
 /* the styles for the section */
 section {
-    flex-basis: 65%;
+    width: 100%; /*Fills section to full width on small screen*/
     & h3 {
         color: maroon;
     }
@@ -128,10 +135,10 @@ section {
 
 /* the styles for the sidebar */
 aside {
-    flex-basis: 35%;
+    width: 100%; /*Makes aside full width*/
     height: fit-content;
     padding: 1em 1.5em; 
-    margin: 1em 0 1em 1.5em;    
+    margin: 1em 0; /*space above and below aside*/
     border: 2px solid steelblue;
     border-radius: 25px;
     & h2 {
@@ -160,3 +167,59 @@ footer {
         color: white;    
     }    
 } 
+
+
+#nav_menu ul ul{
+    position: static; /*Keeps submenu in its normal layout*/
+    width: 100%; /*Makes submenu fill available width*/
+}
+
+#nav_menu ul li:hover > ul,
+#nav_menu ul li:focus-within > ul{
+    display:block; /*Makes submenu visable*/
+}
+
+
+
+@media screen and (min-width: 768px){
+    main{
+        display: flex; /*Moves section and aside beside eachother*/
+        
+    }
+    section{
+        width:65%; /*Gives section space*/
+    }
+    aside{
+        width:35%; /*Gives aside space*/
+        margin: 1em 0 1em 1.5em; /*Adds space around aside*/
+    }
+    #nav_menu > ul{
+        display:flex; /*Puts menu stuff side by side*/
+        flex-wrap:wrap; /*Wraps items if theres no space*/
+    }
+    #nav_menu > ul > li > a{
+        width: auto; /*Allows links to fit text*/
+    }
+    #nav_menu ul ul{
+        position: absolute; /*Puts submenu below menu item*/
+        top:100%; /*Position submenu under*/
+        left:0; /*Aligns submenu left*/
+        width:auto; /*Allows submenu to fit content*/
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
