@@ -1,0 +1,250 @@
+/*  In the body I made the width 700 px
+ * gave it a 2px solid steelblue border, 
+ * gave it a black box shadow, and centered it.
+ * 
+ * */
+@import url('https://fonts.googleapis.com/css2?family=Lora&family=Open+Sans&display=swap');
+
+/*Applies to all elements*/
+*{
+    box-sizing: border-box; /*Padding and borders in widths*/
+}
+
+body {
+    margin: 0; /*Removes outside spacing*/
+    padding:0; /*Removes inside spacing*/
+    background-color: #F0F8FF; 
+    color: #203B40; /*Text color*/
+    font-family: 'Open Sans', sans-serif; /*Main text front*/
+    line-height:1.6; /*Spacing between lines*/
+}
+
+h1, h2, h3, h4{
+    font-family: 'Lora', serif; /*Serif font for headings*/
+}
+
+header{
+    background-color: #176B70; /*Dark teal background*/
+    color:white; /*Text white*/
+    text-align:center; 
+    padding:30px; /*Adds space in header*/
+}
+
+/*Controls main heading*/
+header h1{
+    margin: 0; /*Removes outside spacing*/
+    font-size:36px; /*Sets heading size*/
+}
+
+/*Controls subtitles in header*/
+header p{
+    margin:5px; /*Adds spacing outside*/
+}
+
+/*Controls nav menu*/
+nav{
+    background-color: #ADD8E6; /*Light blue background*/
+}
+
+/*Controls list inside the nav menu*/
+nav ul{
+    list-style-type: none; /*Takes away bullet points*/
+    margin:0; /*Removes outside spacing*/
+    padding:0; /*Removes inside spacing*/
+    display:flex; /*Places links next to each other*/
+    justify-content:center; /*Centers the link*/
+    flex-wrap: wrap; /*Lets links move to another line*/
+}
+
+/*Controls nav link*/
+nav a{
+    display: block; /*Makes link clickable*/
+    padding: 15px 20px; /*Adds space in each link*/
+    color: #203B40; /*Dark teal text*/
+    text-decoration: none; /*Removes underline*/
+    transition: background-color 0.3s; /*Smoothly changes color*/
+}
+
+/*Changes link when mouse goes over it*/
+nav a:hover{
+    background-color: #176B70; /*Dark teal background*/
+    color:white; /*white text*/
+}
+
+/*Highlights page user is currently using*/
+nav a.active{
+    background-color: #176B70; /*Dark teal background*/
+    color: white; /*white text*/
+    font-weight:bold; /*Makes text bold*/
+}
+
+main{
+    max-width:1100px;
+    margin:30px auto; /*Centers main content*/
+    padding:20px;
+}
+
+section{
+    margin-bottom:30px; /*Adds space below each section*/
+}
+
+h2{
+    color:#176B70; /*Dark teal heading*/
+    border-bottom: 2px solid #ADD8E6; /*Light blue line*/
+    padding-bottom: 10px; /*Adds space above line*/
+}
+
+h3{
+    color: #176B70; /*Dark teal heading*/
+}
+
+.intro{
+    display: flex; /*Places image and text side by side*/
+    align-items:center;
+    gap: 30px;
+    background-color: white;
+    padding:20px;
+    border: 1px solid #ADD8E6;
+    border-radius:8px; /*Rounds corners*/
+}
+
+.intro img{
+    width: 200px; /*Sets image width*/
+}
+
+img{
+    max-width:100%; /*Prevents image from overflowing*/
+    height:auto; /*Keeps original image proportions*/
+    border-radius:8px; /*Rounds image corners*/
+}
+
+figure{
+    margin: 10px; /*Adds space around the figure*/
+}
+
+figcaption{
+    text-align:center;
+    font-size: 14px;
+    font-style:italic;
+}
+
+.container{
+    display:flex; /*Places boxes next to each other*/
+    flex-wrap:wrap; /*Allows boxes to move another way*/
+    gap:20px;
+}
+
+.box{
+    flex: 11 250px;
+    min-width:0;
+    background-color:white;
+    border: 1px solid #ADD8E6;
+    border-radius:8px;
+    padding:20px;
+    margin-bottom: 15px;
+}
+
+.box a{
+    color: #176B70;
+    font-weight:bold;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    background-color:white;
+}
+
+caption{
+    font-weight:bold;
+    padding:10px;
+}
+
+th,td{
+    border:1px solid #ADD8E6;
+    padding: 12px;
+    text-align:left;
+    overflow-wrap: break-word;
+}
+
+th{
+    background-color: #176B70;
+    color:white;
+}
+
+footer{
+    background-color: #176B70;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+/*Responsive deign for screens 600 pixels or smaller*/
+@media screen and (max-width:600px){
+    
+    /*Places nav links vertically*/
+    nav ul{
+        flex-direction:column;
+        text-align:center;
+    }
+    
+    /*Places profile image above the text*/
+    .intro{
+        flex-direction:column;
+        text-align: center;
+    }
+    
+    .container{
+        flex-direction:column;
+    }
+    
+    .box{
+        flex:auto;
+    }
+    
+    main{
+        padding:10px;
+        margin: 10px auto;
+    }
+    
+    table{
+        table-layout:fixed;
+        font-size: 13px;
+    }
+    
+    th,td{
+        padding: 6px;
+    }
+    
+    header h1{
+        font-size: 28px;
+    }
+    
+    
+    
+    
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
